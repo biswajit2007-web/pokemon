@@ -13,6 +13,7 @@ html,body{
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: rgb(76, 95, 95);
 }
 .card{
     position: absolute;
@@ -57,4 +58,5 @@ img{
 }
 #card4:hover{
     z-index: 10;
+
 }
